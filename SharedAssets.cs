@@ -14,8 +14,15 @@ namespace AmmoUpgradePack
 {
     internal class SharedAssets : Module
     {
+        internal static AmmoClipCodexScriptable clip_codex_3bm22;
+        internal static AmmoClipCodexScriptable clip_codex_3bm26;
+        internal static AmmoClipCodexScriptable clip_codex_3bm32;
+
+        internal static AmmoClipCodexScriptable clip_codex_3bk18m;
         internal static AmmoType ammo_dm120;
         internal static AmmoClipCodexScriptable codex_dm120;
+
+
         internal static AmmoType ammo_dm105;
         internal static AmmoType ammo_3bk18m;
 
@@ -65,6 +72,11 @@ namespace AmmoUpgradePack
             codex_fagot = clip_codex_scriptables.Where(o => o.name == "clip_9M111").FirstOrDefault();
             codex_malyutka = clip_codex_scriptables.Where(o => o.name == "clip_9M14M").FirstOrDefault();
             codex_itow = clip_codex_scriptables.Where(o => o.name == "clip_I-TOW").FirstOrDefault();
+            clip_codex_3bk18m = clip_codex_scriptables.Where(o => o.name == "clip_3BK18M").FirstOrDefault();
+            clip_codex_3bm22 = clip_codex_scriptables.Where(o => o.name == "clip_3BM22").FirstOrDefault();
+            clip_codex_3bm26 = clip_codex_scriptables.Where(o => o.name == "clip_3BM26").FirstOrDefault();
+            clip_codex_3bm32 = clip_codex_scriptables.Where(o => o.name == "clip_3BM32").FirstOrDefault();
+
             ammo_kobra = codex_scriptables.Where(o => o.name == "ammo_9M112M").FirstOrDefault().AmmoType;
             ammo_3bm32 = codex_scriptables.Where(o => o.name == "ammo_3BM32").FirstOrDefault().AmmoType;
             ammo_3bm28 = codex_scriptables.Where(o => o.name == "ammo_3BM28").FirstOrDefault().AmmoType;

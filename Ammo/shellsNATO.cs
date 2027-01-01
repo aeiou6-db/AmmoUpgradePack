@@ -161,27 +161,27 @@ namespace AmmoUpgradePack
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
+                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.9f));
             }
             List<AmmoType.ArmorOptimization> anticomp1 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
+                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp2 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.6f));
+                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp3 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.5f));
+                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.7f));
             }
             ///
             List<AmmoType.ArmorOptimization> EraTip = new List<AmmoType.ArmorOptimization>();
@@ -222,12 +222,12 @@ namespace AmmoUpgradePack
         ammo_dm33 = new AmmoType();
             Util.ShallowCopy(ammo_dm33, SharedAssets.ammo_dm120);
             ammo_dm33.Name = "DM33 APFSDS-T";
-            ammo_dm33.RhaPenetration = 610;
+            ammo_dm33.RhaPenetration = 580;
             ammo_dm33.Caliber = 120;
-            ammo_dm33.Coeff = 0.24f;
             ammo_dm33.MuzzleVelocity = 1650;
             ammo_dm33.SpallMultiplier = 2f;
             ammo_dm33.Mass = 4.38f;
+            ammo_dm33.Coeff = 0.237f;
             ammo_dm33.MaxSpallRha = 30;
             ammo_dm33.MinSpallRha = 8;
 
@@ -256,11 +256,11 @@ namespace AmmoUpgradePack
             ammo_dm53 = new AmmoType();
             Util.ShallowCopy(ammo_dm53, SharedAssets.ammo_dm120);
             ammo_dm53.Name = "DM53 APFSDS-T";
-            ammo_dm53.RhaPenetration = 740;
+            ammo_dm53.RhaPenetration = 800;
             ammo_dm53.Caliber = 120;
-            ammo_dm53.MuzzleVelocity = 1650;
+            ammo_dm53.MuzzleVelocity = 1670;
             ammo_dm53.Mass = 5.01f;
-            ammo_dm53.Coeff = 0.185f;
+            ammo_dm53.Coeff = 0.246f;
             ammo_dm53.MaxSpallRha = 30;
             ammo_dm53.MinSpallRha = 8;
 
@@ -288,10 +288,10 @@ namespace AmmoUpgradePack
             ammo_dm63 = new AmmoType();
             Util.ShallowCopy(ammo_dm63, SharedAssets.ammo_dm120);
             ammo_dm63.Name = "DM63 APFSDS-T";
-            ammo_dm63.RhaPenetration = 740;
+            ammo_dm63.RhaPenetration = 800;
             ammo_dm63.Caliber = 120;
-            ammo_dm63.Coeff = 0.185f;
-            ammo_dm63.MuzzleVelocity = 1650;
+            ammo_dm63.Coeff = 0.246f;
+            ammo_dm63.MuzzleVelocity = 1670;
             ammo_dm63.Mass = 5.01f;
             ammo_dm63.MaxSpallRha = 30;
             ammo_dm63.MinSpallRha = 8;
@@ -327,7 +327,7 @@ namespace AmmoUpgradePack
             ammo_m900.MuzzleVelocity = 1505;
             ammo_m900.Mass = 6.86f;
             ammo_m900.SpallMultiplier = 1f;
-            ammo_m900.Coeff = 0.21f;
+            ammo_m900.Coeff = 0.41f;
 
             Util.Coalesce(ref ammo_codex_m900);
             ammo_codex_m900.AmmoType = ammo_m900;

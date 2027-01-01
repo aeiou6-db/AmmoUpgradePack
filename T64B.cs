@@ -32,13 +32,13 @@ namespace AmmoUpgradePack
             APToggle.Comment = "Toggles the AP shell converter";
 
             AP = cfg.CreateEntry<string>("(T-64B) AP Shell", "3BM42");
-            AP.Comment = "3BM42 (comp optimized), 3BM46, 3BM42M (comp optimized), 3BM60, 3BM59 (comp optimized)";
+            AP.Comment = "3BM22, 3BM26, 3BM32, 3BM42 (comp optimized), 3BM46, 3BM42M (comp optimized), 3BM60, 3BM59 (comp optimized)";
 
             HEATToggle = cfg.CreateEntry<bool>("(T-64B) HEAT Toggle", true);
             HEATToggle.Comment = "Toggles the HEAT shell converter";
 
             HEAT = cfg.CreateEntry<string>("(T-64B) HEAT Shell", "3BK29");
-            HEAT.Comment = "3BK29, 3BK29M, 3BK31";
+            HEAT.Comment = "3BK18M, 3BK29, 3BK29M, 3BK31";
         }
         private static void HandleConversion(Vehicle vic)
         {
@@ -52,41 +52,11 @@ namespace AmmoUpgradePack
             WeaponSystem main_gun = main_gun_info.Weapon;
             if (APToggle.Value == true)
             {
-                if (AP.Value == "3BM42")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.clip_codex_3bm42;
-                }
-                if (AP.Value == "3BM42M")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.clip_codex_3bm44;
-                }
-                if (AP.Value == "3BM46")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.clip_codex_3bm46;
-                }
-                if (AP.Value == "3BM59")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.clip_codex_3bm59;
-                }
-                if (AP.Value == "3BM60")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.clip_codex_3bm60;
-                }
+                loadout_manager.LoadedAmmoList.AmmoClips[0] = Shells125.ap[AP.Value];
             }
             if (HEATToggle.Value == true)
             {
-                if (HEAT.Value == "3BK29")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[1] = Shells125.clip_codex_3bk29;
-                }
-                if (HEAT.Value == "3BK29M")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[1] = Shells125.clip_codex_3bk29M;
-                }
-                if (HEAT.Value == "3BK31")
-                {
-                    loadout_manager.LoadedAmmoList.AmmoClips[1] = Shells125.clip_codex_3bk31;
-                }
+                loadout_manager.LoadedAmmoList.AmmoClips[1] = Shells125.heat[HEAT.Value];
             }
             for (int i = 0; i < loadout_manager.RackLoadouts.Length; i++)
             {

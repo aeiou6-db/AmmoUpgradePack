@@ -64,6 +64,15 @@ namespace AmmoUpgradePack
         public static AmmoType ammo_3bk31;
         public static GameObject ammo_3bk31_vis = null;
 
+        public static AmmoClipCodexScriptable clip_codex_3of26VT;
+        public static AmmoType.AmmoClip clip_3of26VT;
+        public static AmmoCodexScriptable ammo_codex_3of26VT;
+        public static AmmoType ammo_3of26VT;
+        public static GameObject ammo_3of26VT_vis = null;
+
+        public static Dictionary<string, AmmoClipCodexScriptable> ap;
+        public static Dictionary<string, AmmoClipCodexScriptable> heat;
+
 
         public override void UnloadDynamicAssets()
         {
@@ -79,9 +88,9 @@ namespace AmmoUpgradePack
             ammo_3bm42 = new AmmoType();
             Util.ShallowCopy(ammo_3bm42, SharedAssets.ammo_3bm32);
             ammo_3bm42.Name = "3BM42 APFSDS-T";
-            ammo_3bm42.Coeff = 0.152f;
+            ammo_3bm42.Coeff = 0.121f;
             ammo_3bm42.Caliber = 125;
-            ammo_3bm42.RhaPenetration = 530f;
+            ammo_3bm42.RhaPenetration = 600f;
             ammo_3bm42.Mass = 4.85f;
             ammo_3bm42.MuzzleVelocity = 1700f;
             ammo_3bm42.MaxSpallRha = 24f;
@@ -113,9 +122,9 @@ namespace AmmoUpgradePack
             ammo_3bm44 = new AmmoType();
             Util.ShallowCopy(ammo_3bm44, SharedAssets.ammo_3bm32);
             ammo_3bm44.Name = "3BM42M APFSDS-T";
-            ammo_3bm44.Coeff = 0.152f;
+            ammo_3bm44.Coeff = 0.121f;
             ammo_3bm44.Caliber = 125;
-            ammo_3bm44.RhaPenetration = 680f;
+            ammo_3bm44.RhaPenetration = 660f;
             ammo_3bm44.Mass = 4.85f;
             ammo_3bm44.MuzzleVelocity = 1700f;
             ammo_3bm44.MaxSpallRha = 24f;
@@ -147,8 +156,8 @@ namespace AmmoUpgradePack
             Util.ShallowCopy(ammo_3bm46, SharedAssets.ammo_3bm32);
             ammo_3bm46.Name = "3BM46 APFSDS-T";
             ammo_3bm46.Caliber = 125;
-            ammo_3bm46.Coeff = 0.145f;
-            ammo_3bm46.RhaPenetration = 660f;
+            ammo_3bm46.Coeff = 0.107f;
+            ammo_3bm46.RhaPenetration = 670f;
             ammo_3bm46.Mass = 4.85f;
             ammo_3bm46.MuzzleVelocity = 1700f;
             ammo_3bm46.SpallMultiplier = 1.25f;
@@ -179,10 +188,11 @@ namespace AmmoUpgradePack
             Util.ShallowCopy(ammo_3bm59, SharedAssets.ammo_3bm32);
             ammo_3bm59.Name = "3BM59 APFSDS-T";
             ammo_3bm59.Caliber = 125;
-            ammo_3bm59.RhaPenetration = 800f;
+            ammo_3bm59.RhaPenetration = 730f;
             ammo_3bm59.Mass = 4.53f;
-            ammo_3bm59.MuzzleVelocity = 1610f;
-            ammo_3bm59.Coeff = 0.152f;
+            ammo_3bm59.MuzzleVelocity = 1635f;
+            ammo_3bm59.Coeff = 0.083f;
+            ammo_3bm59.SectionalArea = 0.0014f;
             ammo_3bm59.SpallMultiplier = 1.8f;
             ammo_3bm59.MaxSpallRha = 30f;
             ammo_3bm59.MinSpallRha = 6f;
@@ -211,12 +221,13 @@ namespace AmmoUpgradePack
             Util.ShallowCopy(ammo_3bm60, SharedAssets.ammo_3bm32);
             ammo_3bm60.Name = "3BM60 APFSDS-T";
             ammo_3bm60.Caliber = 125;
-            ammo_3bm60.RhaPenetration = 780f;
+            ammo_3bm60.RhaPenetration = 720f;
             ammo_3bm60.Mass = 4.35f;
             ammo_3bm60.MuzzleVelocity = 1660f;
             ammo_3bm60.SpallMultiplier = 1.25f;
             ammo_3bm60.MaxSpallRha = 24f;
-            ammo_3bm60.Coeff = 0.152f;
+            ammo_3bm60.Coeff = 0.083f;
+            ammo_3bm60.SectionalArea = 0.0014f;
             ammo_3bm60.MinSpallRha = 6f;
 
             Util.Coalesce(ref ammo_codex_3bm60);
@@ -334,6 +345,51 @@ namespace AmmoUpgradePack
             ammo_3bk31.VisualModel.GetComponent<AmmoStoredVisual>().AmmoType = ammo_3bk31;
             ammo_3bk31.VisualModel.GetComponent<AmmoStoredVisual>().AmmoScriptable = ammo_codex_3bk31;
             ////////////////////////////////////////////////////////////////////////////////////////////////
+            /// High Explosive // 
+            ////////////////////////////////////////////////////////////////////////////////////////////////
+            ammo_3of26VT = new AmmoType(); // no special functionality yet, will be added later tho
+            Util.ShallowCopy(ammo_3of26VT, SharedAssets.ammo_3of26);
+            ammo_3of26VT.Name = "3OF26VT HE-FS";
+            ammo_3of26VT.SphericalSpall = true;
+
+            Util.Coalesce(ref ammo_codex_3of26VT);
+            ammo_codex_3of26VT.AmmoType = ammo_3of26VT;
+            ammo_codex_3of26VT.name = "ammo_3OF26VT";
+
+            clip_3of26VT = new AmmoType.AmmoClip();
+            clip_3of26VT.Capacity = 1;
+            clip_3of26VT.Name = "3OF26VT HE-FS-T";
+            clip_3of26VT.MinimalPattern = new AmmoCodexScriptable[1];
+            clip_3of26VT.MinimalPattern[0] = ammo_codex_3of26VT;
+
+            Util.Coalesce(ref clip_codex_3of26VT);
+            clip_codex_3of26VT.name = "clip_3OF26VT";
+            clip_codex_3of26VT.ClipType = clip_3of26VT;
+
+            ammo_3of26VT_vis = GameObject.Instantiate(SharedAssets.ammo_3bk18m.VisualModel);
+            ammo_3of26VT_vis.name = "3OF26VT visual";
+            ammo_3of26VT.VisualModel = ammo_3of26VT_vis;
+            ammo_3of26VT.VisualModel.GetComponent<AmmoStoredVisual>().AmmoType = ammo_3of26VT;
+            ammo_3of26VT.VisualModel.GetComponent<AmmoStoredVisual>().AmmoScriptable = ammo_codex_3of26VT;
+            //////////////////////////////////////////////////////////////////////////////////////////////////
+            ap = new Dictionary<string, AmmoClipCodexScriptable>()
+            {
+                ["3BM22"] = SharedAssets.clip_codex_3bm22,
+                ["3BM26"] = SharedAssets.clip_codex_3bm26,
+                ["3BM32"] = SharedAssets.clip_codex_3bm32,
+                ["3BM42"] = clip_codex_3bm42,
+                ["3BM42M"] = clip_codex_3bm44,
+                ["3BM46"] = clip_codex_3bm46,
+                ["3BM59"] = clip_codex_3bm59,
+                ["3BM60"] = clip_codex_3bm60,
+            };
+            heat = new Dictionary<string, AmmoClipCodexScriptable>()
+            {
+                ["3BK18M"] = SharedAssets.clip_codex_3bk18m,
+                ["3BK29"] = clip_codex_3bk29,
+                ["3BK29M"] = clip_codex_3bk29M,
+                ["3BK31"] = clip_codex_3bk31,
+            };
         }
         public static IEnumerator TandemOptimization(GameState _)
         {
@@ -439,27 +495,27 @@ namespace AmmoUpgradePack
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
+                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.9f));
             }
             List<AmmoType.ArmorOptimization> anticomp1 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
+                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp2 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.6f));
+                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp3 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.5f));
+                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
             }
             ///
 

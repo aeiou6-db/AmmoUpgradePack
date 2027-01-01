@@ -74,8 +74,7 @@ namespace AmmoUpgradePack
             ammo_3bm36.Name = "3BM36 APFSDS-T";
             ammo_3bm36.RhaPenetration = 535;
             ammo_3bm36.Caliber = 115;
-            ammo_3bm36.MuzzleVelocity = 1650;
-            ammo_3bm36.SpallMultiplier = 0.7f;
+            ammo_3bm36.MuzzleVelocity = 1600;
 
             Util.Coalesce(ref ammo_codex_3bm36);
             ammo_codex_3bm36.AmmoType = ammo_3bm36;
@@ -183,8 +182,12 @@ namespace AmmoUpgradePack
             //////////////////////////////////////////////////////////////////////////////////////////
             ammo_M309 = new AmmoType();
             Util.ShallowCopy(ammo_M309, SharedAssets.ammo_3bm20);
-            ammo_M309.RhaPenetration = 470;
             ammo_M309.Name = "M309 APFSDS-T";
+            ammo_M309.RhaPenetration = 480;
+            ammo_M309.Mass = 4.55f;
+            ammo_M309.MuzzleVelocity = 1430f;
+            ammo_M309.SectionalArea = 0.0011f; 
+            ammo_M309.Coeff = 0.171f; 
 
             Util.Coalesce(ref ammo_codex_M309);
             ammo_codex_M309.AmmoType = ammo_M309;
@@ -212,9 +215,9 @@ namespace AmmoUpgradePack
             Util.ShallowCopy(ammo_3ubr11, SharedAssets.ammo_3ubr6);
             ammo_3ubr11.Name = "3UBR11 APFSDS-T";
             ammo_3ubr11.Mass = 0.15f;
-            ammo_3ubr11.Coeff = 0.008f;
+            ammo_3ubr11.Coeff = 0.0218f;
             ammo_3ubr11.MuzzleVelocity = 1260f;
-            ammo_3ubr11.RhaPenetration = 97f;
+            ammo_3ubr11.RhaPenetration = 130f;
             ammo_3ubr11.SpallMultiplier = 0.9f;
             ammo_3ubr11.VisualType = GHPC.Weapons.LiveRoundMarshaller.LiveRoundVisualType.Custom;
 
@@ -237,9 +240,9 @@ namespace AmmoUpgradePack
             Util.ShallowCopy(ammo_3ubr8, SharedAssets.ammo_3ubr6);
             ammo_3ubr8.Name = "3UBR8 APDS-T";
             ammo_3ubr8.Mass = 0.23f;
-            ammo_3ubr8.Coeff = 0.011f;
+            ammo_3ubr8.Coeff = 0.043f;
             ammo_3ubr8.MuzzleVelocity = 1120f;
-            ammo_3ubr8.RhaPenetration = 78f;
+            ammo_3ubr8.RhaPenetration = 89f;
             ammo_3ubr8.VisualType = GHPC.Weapons.LiveRoundMarshaller.LiveRoundVisualType.Custom;
 
             Util.Coalesce(ref ammo_codex_3ubr8);

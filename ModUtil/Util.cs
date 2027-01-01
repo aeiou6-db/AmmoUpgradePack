@@ -1,12 +1,13 @@
-﻿using System.Collections.Generic;
+﻿using GHPC;
+using GHPC.Effects;
+using GHPC.Equipment.Optics;
+using GHPC.Thermals;
+using GHPC.Weaponry;
+using GHPC.Weapons;
+using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
-using GHPC;
-using GHPC.Equipment.Optics;
-using GHPC.Weapons;
-using GHPC.Thermals;
 using UnityEngine;
-using GHPC.Effects;
 
 namespace ModUtil
 {

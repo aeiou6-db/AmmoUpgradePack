@@ -19,7 +19,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
 
-[assembly: MelonInfo(typeof(AmmoUpgradeMod), "Ammo Upgrade Pack", "1.4", "Aeiou6")]
+[assembly: MelonInfo(typeof(AmmoUpgradeMod), "Ammo Upgrade Pack", "1.4.1", "Aeiou6")]
 [assembly: MelonGame("Radian Simulations LLC", "GHPC")]
 
 namespace AmmoUpgrade
