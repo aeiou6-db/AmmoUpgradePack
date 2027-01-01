@@ -167,21 +167,21 @@ namespace AmmoUpgradePack
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
+                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp2 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
+                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp3 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.7f));
+                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
             }
             ///
             List<AmmoType.ArmorOptimization> EraTip = new List<AmmoType.ArmorOptimization>();

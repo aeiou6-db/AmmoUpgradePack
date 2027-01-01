@@ -344,27 +344,27 @@ namespace AmmoUpgradePack
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
+                anticomp0.Add(Util.CreateArmourOptimization(compcodex, 0.9f));
             }
             List<AmmoType.ArmorOptimization> anticomp1 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
+                anticomp1.Add(Util.CreateArmourOptimization(compcodex, 0.85f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp2 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.6f));
+                anticomp2.Add(Util.CreateArmourOptimization(compcodex, 0.8f));
             }
             ///
             List<AmmoType.ArmorOptimization> anticomp3 = new List<AmmoType.ArmorOptimization>();
 
             foreach (ArmorCodexScriptable compcodex in composites)
             {
-                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.5f));
+                anticomp3.Add(Util.CreateArmourOptimization(compcodex, 0.75f));
             }
             ///
 
